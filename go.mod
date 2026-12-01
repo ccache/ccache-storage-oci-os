@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/ccache/ccache-go-storage-helper v0.1.0
-	github.com/oracle/oci-go-sdk/v65 v65.131.0
+	github.com/oracle/oci-go-sdk/v65 v65.132.0
 )
 
 require (
